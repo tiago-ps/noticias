@@ -1,251 +1,43 @@
 [
   {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "Exposição no MAC-USP traça panorama de cinco décadas de videoarte",
-    "summary": "Mais de 60 obras de artistas de 18 países do Sul Global estão reunidas na exposição “Campos de Ressonância”, que fica em cartaz até 28 de fevereiro",
-    "url": "https://agencia.fapesp.br/exposicao-no-mac-usp-traca-panorama-de-cinco-decadas-de-videoarte/59852",
-    "date": "2026-12-18T16:13:38.028533+00:00"
-  },
-  {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "ICTP-SAIFR promove escola sobre modelagem do sistema imunológico",
-    "summary": "Evento em abril de 2027 abordará métodos matemáticos e computacionais aplicados ao estudo das respostas imunológicas; inscrições estão abertas até 12 de janeiro",
-    "url": "https://agencia.fapesp.br/ictp-saifr-promove-escola-sobre-modelagem-do-sistema-imunologico/59848",
-    "date": "2026-12-18T16:13:38.028515+00:00"
-  },
-  {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "Revista da Faculdade de Saúde Pública da USP recebe trabalhos para edição especial",
-    "summary": "Com o tema Saúde Bucal, Sociedade e Políticas Públicas, publicação quer reunir produções científicas que analisem criticamente políticas, práticas e processos no âmbito do SUS",
-    "url": "https://agencia.fapesp.br/revista-da-faculdade-de-saude-publica-da-usp-recebe-trabalhos-para-edicao-especial/59843",
-    "date": "2026-12-18T16:13:38.028482+00:00"
-  },
-  {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "VÍDEO | Tecnologia orienta poda de árvore para diminuir risco de queda",
-    "summary": "Pesquisadores da USP usaram sensoriamento a laser que cria uma “nuvem de pontos”, modelo digital que reproduz a arquitetura da planta. O método foi testado em uma tipuana. A partir do modelo, um algoritmo simula a ação dos ventos e identifica regiões de maior fragilidade mecânica",
-    "url": "https://www.youtube.com/watch?v=AUyh7m9HXp4",
-    "date": "2026-12-18T16:13:38.028469+00:00"
-  },
-  {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "Marés atmosféricas influenciam o relógio biológico e o comportamento de insetos",
-    "summary": "Pesquisadores da Esalq-USP constataram que variações diárias na pressão do ar ajudam a sinalizar a chegada à fase adulta e o acasalamento; veja vídeo",
-    "url": "https://agencia.fapesp.br/mares-atmosfericas-influenciam-o-relogio-biologico-e-o-comportamento-de-insetos/59853",
-    "date": "2026-12-18T16:13:38.028449+00:00"
-  },
-  {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "Centro apoiado pela FAPESP vai usar IA na busca por novos medicamentos",
-    "summary": "Com sede na USP de São Carlos, o CIAAMED terá como foco doenças negligenciadas e emergentes, como esquistossomose, leishmaniose e Chagas",
-    "url": "https://agencia.fapesp.br/centro-apoiado-pela-fapesp-vai-usar-ia-na-busca-por-novos-medicamentos/59854",
-    "date": "2026-12-18T16:13:38.028436+00:00"
-  },
-  {
-    "source": "Agência FAPESP",
-    "category": "Ciência",
-    "title": "Divulgada lista de supervisores para bolsas FAPESP e Unesco-TWAS",
-    "summary": "Oportunidade é voltada a doutores de países em desenvolvimento, exceto o Brasil, interessados em realizar pós-doutorado por 12 meses em instituições paulistas",
-    "url": "https://agencia.fapesp.br/divulgada-lista-de-supervisores-para-bolsas-fapesp-e-unesco-twas/59855",
-    "date": "2026-12-18T16:13:38.028410+00:00"
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Padre ferido por caminhão desgovernado recebe alta após 17 dias internado em Ribeirão Preto, SP",
+    "summary": "Padre ferido por caminhão desgovernado recebe alta após 17 dias internado em Ribeirão Preto, SP Reprodução/Arquivo Pessoal O padre Renato Cézar Zeri, de 66 anos, que ficou ferido quando um caminhão desgovernado arrastou o carro que ele dirigia em Ribeirão Preto (SP), recebeu alta",
+    "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/19/padre-ferido-por-caminhao-desgovernado-recebe-alta-apos-17-dias-internado-em-ribeirao-preto-sp.ghtml",
+    "date": "2026-12-19T15:22:52+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Retirada de aplicativo de ônibus gera reclamações em Fernando de Noronha",
-    "summary": "Aplicativo que rastreava ônibus de Noronha é retirado do ar O taxista Ari Guedes Alcoforado criou um aplicativo que permitia acompanhar a localização dos ônibus de Fernando de Noronha. A ferramenta funcionou por dois meses e passou a ser usada por moradores e turistas, mas foi re",
-    "url": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/18/retirada-de-aplicativo-de-onibus-gera-reclamacoes-em-fernando-de-noronha.ghtml",
-    "date": "2026-12-18T16:10:13+00:00"
+    "title": "Nadadores fazem abraço simbólico em Copacabana em homenagem a socorrista que morreu durante competição",
+    "summary": "Equipes de natação homenageiam socorrista que morreu durante competição no mar de Copacabana Equipes de natação prestaram uma homenagem, na manhã deste sábado (19), ao socorrista Bruno Ribeiro, de 44 anos, que morreu após desaparecer no mar de Copacabana, na Zona Sul do Rio, dura",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/nadadores-fazem-homenagem-a-socorrista-que-morreu-durante-competicao.ghtml",
+    "date": "2026-12-19T15:22:27+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "VÍDEOS: AB 2 de quinta-feira, 17 de dezembro de 2026",
-    "summary": "",
-    "url": "https://g1.globo.com/al/alagoas/edicao/2026/12/18/videos-ab-2-de-quinta-feira-17-de-dezembro-de-2026.ghtml",
-    "date": "2026-12-18T16:09:39+00:00"
+    "title": "Adolescente morre após sofrer choque elétrico em decoração natalina na Grande Florianópolis",
+    "summary": "Adolescente levou choque em decoração natalina em Governador Celso Ramos (SC) Carol Fernandes/NSC TV Um adolescente de 16 anos morreu após sofrer um choque elétrico ao encostar em uma estrutura de decoração de Natal em Governador Celso Ramos, na Grande Florianópolis. O caso ocorr",
+    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/19/adolescente-morre-choque-eletrico-decoracao-natalina-grande-florianopolis.ghtml",
+    "date": "2026-12-19T15:20:58+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Lojas de Teresina mudam horário com escala 5x2 e abrem até as 18h neste domingo para compras de Natal",
-    "summary": "Escala 5x2 começa a valer hoje: nova jornada de trabalho exige adaptação das empresas As lojas do Centro de Teresina começam a se adaptar à escala de trabalho 5x2, que prevê cinco dias de trabalho e dois de descanso. A mudança ocorre após um acordo firmado na terça-feira (15) ent",
-    "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/18/lojas-teresina-escala-5x2-horario-funcionamento-natal.ghtml",
-    "date": "2026-12-18T16:09:02+00:00"
+    "title": "Festas de fim de ano: pesquisa mostra variação nos preços dos principais itens da ceia",
+    "summary": "Ceia de Natal ilustrativa Prefeitura de Campos/Divulgação/Arquivo O Programa Municipal de Proteção e Defesa do Consumidor (Procon Aracaju) realizou um levantamento de preços dos itens consumidos tradicionalmente nas ceias de Natal e Ano Novo. Ao todo, 24 produtos foram consultado",
+    "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/19/festas-de-fim-de-ano-pesquisa-mostra-variacao-nos-precos-dos-principais-itens-da-ceia.ghtml",
+    "date": "2026-12-19T15:20:06+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Justiça cancela festas das torcidas organizadas do Sport e do Santa Cruz por riscos à segurança pública",
-    "summary": "Presidentes das torcidas Inferno Coral e Jovem comentam cancelamento de festas pelo MPPE As festas das torcidas Inferno Coral, do Santa Cruz, e da Jovem, do Sport Club do Recife, foram suspensas por decisões do Ministério Público de Pernambuco (MPPE). As festividades, que celebra",
-    "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/18/mppe-cancela-festas-das-torcidas-organizadas-do-sport-e-do-santa-cruz-por-riscos-a-seguranca-publica.ghtml",
-    "date": "2026-12-18T16:07:27+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts - Reuters",
-    "summary": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
-    "date": "2026-12-18T16:07:07+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Ex-funcionário de cooperativa de crédito e mais 11 pessoas são indiciados por fraude de R$ 1,5 milhão em Boa Vista",
-    "summary": "Fachada de uma unidade da Sicoob Credisul no Brasil. Assessoria Sicoob/Arquivo Doze pessoas foram indiciadas por participação em uma fraude com cartões de crédito que causou prejuízo de R$ 1.524.486,20 à Cooperativa de Crédito de Livre Admissão de Roraima (Sicoob) em Boa Vista. O",
-    "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/18/ex-funcionario-de-cooperativa-de-credito-e-mais-11-pessoas-sao-indiciados-por-fraude-de-r-15-milhao-em-boa-vista.ghtml",
-    "date": "2026-12-18T16:06:37+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Assista ao Gazeta Meio Dia - edição regional",
-    "summary": "Assista ao Gazeta Meio Dia - edição regional Fique bem informado com o seu jornal da hora do almoço.",
-    "url": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
-    "date": "2026-12-18T16:05:31+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Assista ao Gazeta Meio Dia",
-    "summary": "Assista ao Gazeta Meio Dia Fique bem informado com o seu jornal da hora do almoço.",
-    "url": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
-    "date": "2026-12-18T16:05:05+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Márcio Canella deixa a prisão após decisão do STF; deputado é investigado por ligação com esquema de lavagem de dinheiro",
-    "summary": "O Supremo Tribunal Federal (STF) mandou soltar nesta sexta-feira (18) o deputado eleito Márcio Canella (União Brasil). Ele, que estava preso há mais de 2 meses, terá que usar tornozeleira eletrônica. A soltura acontece no mesmo dia em que o político foi diplomado por procuração p",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/stf-manda-soltar-marcio-canella.ghtml",
-    "date": "2026-12-18T16:04:54+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Assista aos telejornais da TV Subaé",
-    "summary": "Assista aos telejornais da TV Subaé",
-    "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-    "date": "2026-12-18T16:03:12+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Assista aos telejornais da TV Bahia",
-    "summary": "Assista aos telejornais da TV Bahia",
-    "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-    "date": "2026-12-18T16:03:06+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "VÍDEOS: RJ1 de sexta, 18 de dezembro de 2026",
-    "summary": "Assista aos vídeos do telejornal com as notícias do Rio de Janeiro.",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-sexta-18-de-dezembro-de-2026.ghtml",
-    "date": "2026-12-18T16:02:30+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "CNPEM desenvolve chip que pode ajudar no diagnóstico precoce da Mpox",
-    "summary": "Pesquisadores do CNPEM, em Campinas (SP), desenvolveram chip capaz de identificar quantidades pequenas de uma proteína do vírus da Mpox. Reprodução/EPTV Pesquisadores do Centro Nacional de Pesquisa em Energia e Materiais (CNPEM), em Campinas (SP), desenvolveram um chip capaz de i",
-    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/18/cnpem-desenvolve-chip-que-pode-ajudar-no-diagnostico-precoce-da-mpox.ghtml",
-    "date": "2026-12-18T16:01:56+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Embraer e Saab avançam em acordo para fabricar mais 16 caças Gripen para a FAB no interior de SP",
-    "summary": "Embraer e Saab renovam o Heads of Agreement para produção de caças Gripen adicionais para a Força Aérea Brasileira Embraer/Divulgação A Embraer e a fabricante sueca Saab anunciaram, nesta sexta-feira (18), um novo avanço nas negociações para a produção de mais de 16 caças Gripen ",
-    "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/18/embraer-e-saab-avancam-em-acordo-para-fabricar-mais-16-cacas-gripen-para-a-fab-no-interior-de-sp.ghtml",
-    "date": "2026-12-18T16:01:30+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Carreta é abandonada em rodovia e perde toda a carga de óleo vegetal em Botucatu",
-    "summary": "Carreta carregada com óleo vegetal é abandonada e perde toda a carga após um vazamento na SP-209, nesta sexta-feira (18), em Botucatu (SP) Defesa Civil Uma carreta carregada com óleo vegetal foi abandonada e perdeu toda a carga após um vazamento na madrugada desta sexta-feira (18",
-    "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/18/carreta-e-abandonada-em-rodovia-e-perde-toda-a-carga-de-oleo-vegetal-em-botucatu.ghtml",
-    "date": "2026-12-18T16:00:06+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Vai comprar um apartamento na planta? Veja o que avaliar antes de fechar negócio",
-    "summary": "Vece Urbanismo Divulgação Quanto preciso ter de entrada? O que vou pagar enquanto o apartamento estiver em construção? Como saber se a prestação cabe no orçamento da família? Para quem está comprando o primeiro imóvel, essas perguntas vêm acompanhadas de uma decisão que pode pesa",
-    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/vece-urbanismo-vece-urbanismo-apaixonada-por-desenvolver-lugares-que-transformam-vidas/noticia/2026/12/18/vai-comprar-um-apartamento-na-planta-veja-o-que-avaliar-antes-de-fechar-negocio.ghtml",
-    "date": "2026-12-18T16:00:00+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "TJ investiga se mulher é mãe de paraibano adotado por família italiana",
-    "summary": "O paraibano Roberto Moschini, de 42 anos, adotado por italianos na infância, busca ajuda da Justiça na Paraíba para encontrar sua família biológica. Reprodução/TV Cabo Branco O Tribunal de Justiça da Paraíba (TJPB) está investigando se Maria de Lourdes, de 62 anos, é mãe do parai",
-    "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/18/tj-investiga-se-mulher-e-mae-de-paraibano-adotado-por-familia-italiana.ghtml",
-    "date": "2026-12-18T15:59:52+00:00"
-  },
-  {
-    "source": "Tecnoblog",
-    "category": "Tecnologia",
-    "title": "Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA",
-    "summary": "Componentes de memória serão usados nos modems 5G da Apple a partir de 2028. Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA",
-    "url": "https://tecnoblog.net/noticias/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-produzir-chips-nos-eua/",
-    "date": "2026-12-18T15:59:28+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Assista ao EPTV1",
-    "summary": "Assista ao EPTV1 Transmissão encerrada.",
-    "url": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-    "date": "2026-12-18T15:57:53+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Humorista Renato Albani anuncia nascimento da filha após cesárea de emergência em Balneário Camboriú",
-    "summary": "Filha do humorista Renato Albani com Juliana Fructuozo Albani nasceu em cesárea de emergência em SC Redes sociais/Reprodução O humorista Renato Albani anunciou que a filha nasceu após uma cesárea de emergência em Balneário Camboriú, no Litoral Norte de Santa Catarina, na tarde de",
-    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/filha-humorista-renato-albani-nasce-cesarea-emergencia-balneario-camboriu.ghtml",
-    "date": "2026-12-18T15:54:59+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Linha Sul do Metrô do Recife fica três horas sem funcionar por causa de curto-circuito em subestações de energia",
-    "summary": "Linha Sul do Metrô do Recife para de funcionar após curto-circuito A Linha Sul do Metrô do Recife ficou sem funcionar durante três horas nesta sexta-feira (18) por causa de um curto-circuito que causou problemas nas subestações de energia, de acordo com a Companhia Brasileira de ",
-    "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/18/linha-sul-do-metro-do-recife-curto-circuito.ghtml",
-    "date": "2026-12-18T15:54:52+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Quina: aposta de Mairinque leva R$ 19 milhões",
-    "summary": "G1 | Loterias - Quina 7189 Uma aposta de Mairinque (SP) levou o prêmio principal de R$ 19.021.325,49 do concurso 7.189 da Quina com números sorteados nesta quinta-feira (17). Segundo os dados da Caixa Econômica Federal, o jogo premiado foi uma aposta simples, com cinco números, r",
-    "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/quina-aposta-de-mairinque-leva-r-19-milhoes.ghtml",
-    "date": "2026-12-18T15:54:46+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Sem energia há três dias, moradores relatam perda de alimentos em Bom Jesus do Itabapoana",
-    "summary": "Moradores de Bom Jesus do Itabapoana relatam três dias sem luz Moradores do bairro Monte Calvário, em Bom Jesus do Itabapoana, no Noroeste Fluminense, relatam que estão há três dias sem energia elétrica. Segundo eles, a interrupção no fornecimento ocorreu após um apagão que durou",
-    "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/18/sem-energia-ha-tres-dias-moradores-relatam-perda-de-alimentos-em-bom-jesus-do-itabapoana.ghtml",
-    "date": "2026-12-18T15:54:20+00:00"
-  },
-  {
-    "source": "G1",
-    "category": "Brasil",
-    "title": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté",
-    "summary": "Um acidente entre uma moto e uma carreta deixou duas pessoas feridas na manhã desta sexta-feira (18), na Dutra, em Taubaté (SP). Segundo as informações da Polícia Rodoviária Federal, a moto bateu na traseira da carreta na altura do km 107, no sentido São Paulo. As vítimas são o c",
-    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/18/acidente-entre-moto-e-carreta-deixa-duas-pessoas-feridas-na-dutra-em-taubate.ghtml",
-    "date": "2026-12-18T15:53:39+00:00"
+    "title": "Violência psicológica, física ou sexual atinge 59 mil mulheres no Amapá, aponta IBGE",
+    "summary": "IBGE mostra que violência sexual contra mulher é mais grave na Região Norte do país Cerca de 59 mil mulheres de 15 a 49 anos sofreram violência psicológica, física ou sexual no Amapá, segundo dados da Pesquisa Nacional de Demografia e Saúde (PNDS) 2023, divulgados na sexta-feira ",
+    "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/19/violencia-psicologica-fisica-ou-sexual-atinge-59-mil-mulheres-no-amapa-aponta-ibge.ghtml",
+    "date": "2026-12-19T15:19:04+00:00"
   },
   {
     "source": "G1",
@@ -253,710 +45,918 @@
     "title": "Assista aos telejornais da TV Liberal",
     "summary": "Assista aos telejornais da TV Liberal g1 transmite os telejornais Jornal Liberal 1ª e 2ª Edição.",
     "url": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-    "date": "2026-12-18T15:53:10+00:00"
+    "date": "2026-12-19T15:18:51+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Golpe da locação de carros: dupla é presa suspeita de integrar esquema de fraude contra locadoras de veículos em Manaus",
-    "summary": "Dupla é presa suspeita de integrar esquema de fraude contra locadoras de veículos em Manaus Foto: Divulgação/PC-AM Dois homens, de 26 e 35 anos, foram presos em flagrante por receptação qualificada na quinta-feira (17), no bairro Flores, zona centro-sul de Manaus. A prisão foi re",
-    "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/18/golpe-da-locacao-de-carros-dupla-e-presa-investigada-por-fraude-e-revenda-de-veiculos-em-manaus.ghtml",
-    "date": "2026-12-18T15:52:18+00:00"
+    "title": "China cancela pré-estreia de 'Duna: Parte Três' após figurinista citar Dalai Lama",
+    "summary": "Anya Taylor-Joy e Timothée Chalamet em cena de 'Duna: Parte 3' Niko Tavernise/Warner Bros. Pictures A pré-estreia do filme americano “Duna: Parte Três” foi cancelada na China. A informação foi divulgada neste sábado (19) pelo perfil oficial do filme no Weibo, rede social chinesa.",
+    "url": "https://g1.globo.com/pop-arte/noticia/2026/12/19/china-cancela-pre-estreia-de-duna-parte-tres-apos-figurinista-citar-dalai-lama.ghtml",
+    "date": "2026-12-19T15:17:02+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Mineradora tem vazamento de cianeto e funcionários são levados a hospital após risco de contaminação, diz delegado",
-    "summary": "Mineradora tem vazamento de cianeto em Mara Rosa, Goiás Reprodução/TV Anhanguera Dois funcionários de uma mineradora foram levados ao hospital após o risco de contaminação por um vazamento de cianeto em Mara Rosa, na região norte de Goiás. Ao g1, o delegado Peterson Amin disse qu",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/12/18/mineradora-tem-vazamento-de-cianeto-e-funcionarios-sao-levados-a-hospital-apos-risco-de-contaminacao-diz-delegado.ghtml",
-    "date": "2026-12-18T15:51:19+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Confiança do consumidor nos EUA melhora em dezembro",
-    "summary": "Indicador da Universidade de Michigan superou as projeções do mercado mas incertezas econômicas ainda preocupam",
-    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/confianca-do-consumidor-nos-eua-melhora-em-dezembro/",
-    "date": "2026-12-18T15:50:32+00:00"
+    "title": "Mpox: Pará registra 21 casos em 2026; veja sintomas e formas de transmissão",
+    "summary": "Ministério da Saúde anuncia comora de novos lotes de vacinas contra a Mpox O Pará registrou 21 casos confirmados de mpox entre 1º de janeiro e 15 de dezembro de 2026, segundo dados informados neste sábado (19) pela Secretaria de Estado de Saúde Pública do Pará (Sespa). De acordo ",
+    "url": "https://g1.globo.com/pa/para/noticia/2026/12/19/mpox-para-registra-21-casos-em-2026-veja-sintomas-e-formas-de-transmissao.ghtml",
+    "date": "2026-12-19T15:15:15+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "VÍDEOS: BDP de sexta-feira, 18 de dezembro de 2026",
-    "summary": "Assista aos vídeos do telejornal com notícias do Pará.",
-    "url": "https://g1.globo.com/pa/para/edicao/2026/12/18/videos-bdp-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
-    "date": "2026-12-18T15:49:10+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Análise: Desastres naturais deixam R$ 19 bilhões de prejuízo ao país",
-    "summary": "Desastres naturais atingiram causados pelo El Niño quase 16 milhões de brasileiros entre julho e novembro, segundo a CNM; análise de Pedro Côrtes para o CNN Novo Dia",
-    "url": "https://www.cnnbrasil.com.br/nacional/brasil/analise-desastres-naturais-deixam-r-19-bilhoes-de-prejuizo-ao-pais/",
-    "date": "2026-12-18T15:48:31+00:00"
+    "title": "Empresário português preso em Campinas é suspeito de aplicar golpes que movimentaram 4 milhões de euros",
+    "summary": "Empresário português procurado por crimes de fraude e falsificação foi preso pela PM em Campinas (SP), nesta sexta-feira (18) Polícia Militar O empresário português preso em Campinas (SP) nesta sexta-feira (18) é suspeito de participar de um esquema de fraudes que movimentou mais",
+    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/19/empresario-portugues-preso-em-campinas-e-suspeito-de-aplicar-golpes-que-movimentaram-milhoes-de-euros.ghtml",
+    "date": "2026-12-19T15:15:09+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Geddel Vieira Lima deixa de ser investigado em caso de fuga de presos na Bahia; entenda",
-    "summary": "O ex-ministro Geddel Vieira Lima em imagem de maio de 2016 Evaristo Sa/AFP/Arquivo O ex-ministro Geddel Vieira Lima deixou de ser investigado no caso da fuga de 16 detentos do Conjunto Penal de Eunápolis, no extremo sul da Bahia. Segundo apuração do g1 nesta sexta-feira (18), o a",
-    "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/18/geddel-caso-de-fuga-de-presos-na-bahia.ghtml",
-    "date": "2026-12-18T15:48:06+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Calor e temporais marcam último fim de semana da primavera; veja previsão",
-    "summary": "Instabilidade deve atingir diferentes regiões entre sábado (19) e domingo (20); em São Paulo, chuva forte pode provocar alagamentos",
-    "url": "https://www.cnnbrasil.com.br/nacional/brasil/calor-e-temporais-marcam-ultimo-fim-de-semana-da-primavera-veja-previsao/",
-    "date": "2026-12-18T15:47:23+00:00"
+    "title": "Condenado 70 anos de prisão por estuprar própria filha criança segue na lista de mais procurados do Brasil",
+    "summary": "Alamir Laurence de Souza Cruz Casarin foi condenado a mais de 70 anos de prisão por estuprar própria filha, uma menina de 9 anos de idade Reprodução/Instagram/Senasp O governo brasileiro segue em busca do foragido da Justiça Alamir Laurence de Souza Cruz Casarin, condenado a mais",
+    "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/19/condenado-70-anos-de-prisao-por-estuprar-propria-filha-crianca-segue-na-lista-de-mais-procurados-do-brasil.ghtml",
+    "date": "2026-12-19T15:14:45+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Prefeitura regulariza 'gato' de energia em imóvel da Vigilância Epidemiológica de Jaboticabal, SP",
-    "summary": "Ligação clandestina na Vigilância Epidemiológica de Jaboticabal, SP, é regularizada A Prefeitura de Jaboticabal (SP) informou que regularizou, na manhã desta sexta-feira (18), a ligação clandestina de energia elétrica em um imóvel utilizado pela Vigilância Epidemiológica, na regi",
-    "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/18/prefeitura-regulariza-gato-de-energia-em-imovel-da-vigilancia-epidemiologica-de-jaboticabal-sp.ghtml",
-    "date": "2026-12-18T15:46:42+00:00"
+    "title": "DF recebe novas vacinas contra mpox em meio ao aumento de casos da doença",
+    "summary": "DF recebe novas vacinas contra mpox em meio ao aumento de casos da doença TV Globo/reprodução O Distrito Federal recebeu neste sábado (19) uma nova remessa de vacinas contra a mpox, enviada pelo Ministério da Saúde. Ao todo, foram entregues 500 frascos do imunizante, que podem re",
+    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/19/df-recebe-novas-vacinas-contra-mpox-em-meio-ao-aumento-de-casos-da-doenca.ghtml",
+    "date": "2026-12-19T15:13:32+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "‘Falou para mim que lembrou do acidente’, diz tia de menino de 11 anos atingido por galho de árvore no Leblon",
-    "summary": "Menino atingido por galho no Leblon lembra de acidente O menino Pedro Henrique Azevedo, de 11 anos, se recupera de uma cirurgia na cabeça após ser atingido por um galho de uma árvore de grande porte no Leblon, na Zona Sul do Rio. O garoto está internado na Unidade de Terapia Inte",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/falou-para-mim-que-lembrou-do-acidente-diz-tia-de-menino-atingido-por-galho-de-arvore.ghtml",
-    "date": "2026-12-18T15:46:37+00:00"
+    "title": "Lobo-marinho-subantártico resgatado com hipotermia volta ao mar após 120 dias de reabilitação; VÍDEO",
+    "summary": "Lobo-marinho-subantártico é devolvido ao mar após 120 dias de reabilitação em Santos, SP Um lobo-marinho-subantártico (Arctocephalus tropicalis) foi devolvido ao mar na sexta-feira (18), nas proximidades do Parque Estadual Marinho da Laje de Santos, no litoral de São Paulo, após ",
+    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/19/lobo-marinho-subantartico-resgatado-com-hipotermia-volta-ao-mar-apos-120-dias-de-reabilitacao-video.ghtml",
+    "date": "2026-12-19T15:12:15+00:00"
   },
   {
     "source": "G1",
     "category": "Brasil",
-    "title": "Entenda supostas ações de Léo Valverde em esquema envolvendo BRB",
-    "summary": "Leonardo Valverde, empresário preso no âmbito da operação Compliance Zero, em foto de arquivo LinkedIn/Reprodução Apontado como interlocutor do ex-governador do Distrito Federal Ibaneis Rocha (MDB) nas relações com Daniel Vorcaro, ex-dono do Banco Master, Leonardo Valverde teria ",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/supostas-acoes-de-leo-valverde-brb.ghtml",
-    "date": "2026-12-18T15:46:10+00:00"
+    "title": "Homem morre durante ocorrência da PM no interior do Tocantins, diz SSP",
+    "summary": "Carro da Polícia Militar do Tocantins PM-TO/Divulgação Um homem de 24 anos morreu durante uma ocorrência da Polícia Militar em Paraíso do Tocantins, na região central do estado, segundo a Secretaria da Segurança Pública (SSP). O caso foi registrado nesta sexta-feira (18). O homem",
+    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/19/homem-morre-durante-ocorrencia-da-policia-militar-no-interior-do-to.ghtml",
+    "date": "2026-12-19T15:11:31+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Assista ao JAP1 deste sábado (19)",
+    "summary": "Assista ao JAP1 deste sábado (19) O g1 transmite ao vivo, diariamente, os telejornais Bom Dia Amapá (7h), JAP1 (11h45) e JAP2 (19h05).",
+    "url": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
+    "date": "2026-12-19T15:10:42+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida",
+    "summary": "Protest against the high cost of living and austerity in France Stephanie Lecocq / REUTERS Autoridades francesas mobilizaram 70 mil policiais neste sábado (19) para impedir que ativistas, sindicatos e estudantes façam novas manifestações contra o custo de vida e a política de aus",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/19/governo-frances-mobiliza-70-mil-policiais-para-proibir-protestos-contra-aumento-do-custo-de-vida.ghtml",
+    "date": "2026-12-19T15:08:25+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "'Não é um dia de festa', diz vice ao assumir lugar de prefeito preso por assediar funcionária de hotel em SP",
+    "summary": "Prefeito de MS anda de cueca em corredor de hotel antes de ser preso por assédio \"Não é um dia de festa\". Foi assim que a vice-prefeita de Ivinhema, Ângela Casarotti (PP), descreveu a posse como chefe interina do Executivo municipal, neste sábado (19), após a prisão do prefeito J",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/19/nao-e-um-dia-de-festa-diz-vice-ao-assumir-lugar-de-prefeito-preso-por-assediar-funcionaria-de-hotel-em-sp.ghtml",
+    "date": "2026-12-19T15:05:30+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Entregador de 34 anos é morto a tiros em ramal no Segundo Distrito de Rio Branco",
+    "summary": "Entregador de 34 anos é morto a tiros em ramal de Rio Branco O entregador Hitalo Viana da Silva, de 34 anos, foi morto a tiros na noite dessa sexta-feira (18), no Ramal da Judia, no bairro Belo Jardim I, segundo distrito de Rio Branco. Segundo a Polícia Militar do Acre (PM-AC), e",
+    "url": "https://g1.globo.com/ac/acre/noticia/2026/12/19/entregador-de-34-anos-e-morto-a-tiros-em-ramal-no-segundo-distrito-de-rio-branco.ghtml",
+    "date": "2026-12-19T15:04:53+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Motociclista morre após colidir com vaca na MA-122, na Região Tocantina",
+    "summary": "Motociclista morre após colidir com vaca na MA-122, na Região Tocantina Divulgação/Redes sociais Um motociclista, identificado como Renan Valadares, morreu após bater em uma vaca na MA-122, na noite dessa sexta-feira (18), entre os municípios de Senador La Rocque e João Lisboa, n",
+    "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/19/motociclista-morre-apos-colidir-com-vaca-na-ma-122-na-regiao-tocantina.ghtml",
+    "date": "2026-12-19T15:02:26+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Assista ao Link Vanguarda ao vivo no g1",
+    "summary": "Assista ao Link Vanguarda ao vivo no g1 Assista diariamente aos telejornais da emissora no g1. De segunda a sexta-feira, assista ao Bom Dia Vanguarda, Link Vanguarda e Jornal Vanguarda. Aos sábados, acompanhe o Link Vanguarda e o Jornal Vanguarda",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
+    "date": "2026-12-19T15:00:55+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Curso de medicina de faculdade no interior de SP tem nota mínima no Enamed pelo 2º ano consecutivo",
+    "summary": "Faculdade de Rio Preto (SP) fica com nota 1 no Enamed 2026 Divulgação/Unilago O curso de medicina de uma universidade privada de São José do Rio Preto, no interior de São Paulo, obteve nota mínima no Exame Nacional de Avaliação da Formação Médica (Enamed), divulgado na quarta-fei",
+    "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/19/nota-enamed-2026-com-avaliacao-de-faculdades-do-noroeste-de-sp.ghtml",
+    "date": "2026-12-19T15:00:24+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Ibama investiga manchas de óleo no litoral de três estados do Nordeste",
-    "summary": "Órgão ambiental acionou grupos de avaliação de poluição após registros na Paraíba, em Pernambuco e no Rio Grande do Norte",
-    "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ibama-investiga-manchas-de-oleo-no-litoral-de-tres-estados-do-nordeste/",
-    "date": "2026-12-18T15:44:05+00:00"
+    "title": "Por que jovens chineses estão obcecados em visitar a Islândia",
+    "summary": "Mais de 137 mil visitantes asiáticos desembarcaram na ilha nórdica motivados por redes sociais e nova rota aérea direta",
+    "url": "https://www.cnnbrasil.com.br/internacional/por-que-jovens-chineses-estao-obcecados-em-visitar-a-islandia/",
+    "date": "2026-12-19T15:00:21+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "EUA: Congresso aprova projeto para banir veículos chineses ao menos 15 anos",
-    "summary": "Medida aprovada no Congresso segue para sanção do presidente Donald Trump e prevê restrições a partir de 2027",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-congresso-aprova-projeto-para-banir-veiculos-chineses-ao-menos-15-anos/",
-    "date": "2026-12-18T15:39:47+00:00"
+    "title": "Saiba como remover manchas amareladas dos travesseiros e deixá-los mais brancos",
+    "summary": "Acúmulo de suor oleosidade e produtos nos tecidos pode ser eliminado com técnicas simples de lavagem na máquina ou à mão",
+    "url": "https://www.cnnbrasil.com.br/curiosidades/saiba-como-remover-manchas-amareladas-dos-travesseiros-e-deixa-los-mais-brancos/",
+    "date": "2026-12-19T15:00:14+00:00"
   },
   {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Mangione due for sentencing in health insurance CEO killing case - Reuters",
-    "summary": "Mangione due for sentencing in health insurance CEO killing case Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-    "date": "2026-12-18T15:37:15+00:00"
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Acidente entre carros deixa dois feridos na RJ-137, em Barra do Piraí",
+    "summary": "Acidente entre carros deixa dois feridos na RJ-137, em Barra do Piraí Reprodução/Redes Sociais Um acidente entre dois carros deixou duas pessoas feridas na noite de sexta-feira (18) na RJ-137, em Barra do Piraí (RJ). O caso aconteceu na altura do bairro Belvedere. Segundo o Corpo",
+    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/19/acidente-entre-carros-deixa-dois-feridos-na-rj-137-em-barra-do-pirai.ghtml",
+    "date": "2026-12-19T15:00:07+00:00"
   },
   {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "ECB policymakers sparred over higher inflation projections, sources say - Reuters",
-    "summary": "ECB policymakers sparred over higher inflation projections, sources say Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
-    "date": "2026-12-18T15:34:35+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Sem Wesley, Jornal italiano detalha “sérios apuros” da Roma",
-    "summary": "Desde a lesão do lateral ex-Flamengo, o time da capital italiana não venceu mais e viu o desempenho piorar consideravelmente, segundo a imprensa local",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/sem-wesley-jornal-italiano-detalha-serios-apuros-da-roma/",
-    "date": "2026-12-18T15:31:16+00:00"
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Veja quem era cantora Fabi Oliveira, ex-The Voice que morreu após cirurgia, em Goiás",
+    "summary": "Cantora Fabi Oliveira morre após complicações de cirurgia, em Goiânia A cantora Fabiana Oliveira, de 48 anos, que morreu em Goiânia, era vocalista da Banda Young e foi semifinalista do programa The Voice Brasil em 2019. Segundo o amigo de longa data Warley Moura, a artista tinha ",
+    "url": "https://g1.globo.com/go/goias/noticia/2026/12/19/veja-quem-era-cantora-fabi-oliveira-ex-the-voice-que-morreu-apos-cirurgia-em-goias.ghtml",
+    "date": "2026-12-19T15:00:01+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Aeroporto de Confins (MG) deve receber 480 mil passageiros no fim de ano",
-    "summary": "Movimentação está prevista entre 19 de dezembro e 5 de janeiro; aeroportos administrados pela mesmo concessionária prevê movimentação próxima aos 1,3 milhão de pessoas",
-    "url": "https://www.cnnbrasil.com.br/infra/aeroporto-de-confins-mg-deve-receber-480-mil-passageiros-no-fim-de-ano/",
-    "date": "2026-12-18T15:30:32+00:00"
+    "title": "Cubanos estarão “muito melhor” com intervenção dos EUA, diz futuro secretário de Trump",
+    "summary": "O próximo porta-voz da Casa Branca, Mike Waltz, deu a afirmação em um episódio de podcast que será lançado em breve",
+    "url": "https://www.cnnbrasil.com.br/internacional/cubanos-estarao-muito-melhor-com-intervencao-dos-eua-diz-futuro-secretario-de-trump/",
+    "date": "2026-12-19T14:58:36+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Apreensão de 15 aves em cativeiro termina com multa de R$ 9,7 mil no interior de SP",
+    "summary": "Polícia Ambiental apreende 15 aves silvestres mantidas em cativeiro no interior de SP Polícia Ambiental A Polícia Ambiental apreendeu 15 aves silvestres que eram mantidas em cativeiro em uma casa de Santa Cruz das Palmeiras (SP), na sexta-feira (18). O responsável pelos pássaros ",
+    "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/19/apreensao-de-15-aves-em-cativeiro-termina-com-multa-de-r-97-mil-no-interior-de-sp.ghtml",
+    "date": "2026-12-19T14:56:18+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Governador Tarcísio de Freitas visita Alto Tietê e anuncia auxílio para famílias afetadas pelas chuvas",
+    "summary": "Governador Tarcísio de Freitas em visita a Mogi das Cruzes neste sábado (19) Júlia Andrade/TV Diário O governador de São Paulo, Tarcísio de Freitas, anunciou neste sábado (19), durante visita a Mogi das Cruzes, um auxílio financeiro de R$ 1 mil para cada família atingida pelas ch",
+    "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/governador-tarcisio-de-freitas-visita-alto-tiete-e-anuncia-auxilio-para-familias-afetadas-pelas-chuvas.ghtml",
+    "date": "2026-12-19T14:56:17+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+    "summary": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. Segundo o ministério, o valor é o maior já registrado para o período e representa um crescimento d",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+    "date": "2026-12-19T14:55:32+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Homem é preso suspeito de matar companheira a facadas em Atibaia, SP",
+    "summary": "Delegacia de Defesa da Mulher começa a funcionar em Atibaia Reprodução/TV Vanguarda Uma mulher de 43 anos foi morta a facadas dentro de casa, em Atibaia (SP), nesta sexta-feira (18). O companheiro dela, de 46 anos, foi preso em flagrante suspeito de cometer o crime, registrado co",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/19/homem-e-preso-suspeito-de-matar-companheira-a-facadas-em-atibaia-sp.ghtml",
+    "date": "2026-12-19T14:55:16+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "EPTV 1 Piracicaba ao vivo",
+    "summary": "EPTV 1 Piracicaba ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
+    "url": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
+    "date": "2026-12-19T14:54:01+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Assista ao Bahia Meio Dia",
+    "summary": "Assista ao Bahia Meio Dia Assista aos telejornais da TV Bahia",
+    "url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+    "date": "2026-12-19T14:51:55+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "CRM-MT vai investigar morte de engenheira após cirurgia plástica em Várzea Grande",
+    "summary": "Engenheira eletricista Mikaellen Geny Carvalho Benevides, de 34 anos Redes sociais O Conselho Regional de Medicina de Mato Grosso (CRM-MT) informou que vai instaurar uma sindicância para investigar a morte da engenheira eletricista Mikaellen Geny Carvalho Benevides, de 34 anos, a",
+    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/19/crm-mt-vai-investigar-morte-de-engenheira-apos-cirurgia-plastica-em-varzea-grande.ghtml",
+    "date": "2026-12-19T14:51:46+00:00"
+  },
+  {
+    "source": "G1",
+    "category": "Brasil",
+    "title": "Plantação de mandioca revela sítio arqueológico com cerâmica rara no oeste do Pará",
+    "summary": "Fragmento de cerâmica Koriabo achado no Sítio Cem por Um, em Monte Alegre, Divulgação/Projeto AMA/ Andréa Batista/MPEG A colheita de mandioca no \"Sítio Cem por Um\", em Monte Alegre, no oeste do Pará, revelou um tesouro histórico. Os agricultores Jairo Mota da Silva e Nelma Rodrig",
+    "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/19/plantacao-de-mandioca-revela-sitio-arqueologico-com-ceramica-rara-no-oeste-do-para.ghtml",
+    "date": "2026-12-19T14:49:44+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Fachin espera solução do caso de Deltan no TSE, mas não descarta intervir",
-    "summary": "Presidente do Supremo defende que impasse seja resolvido no âmbito da Justiça Eleitoral e sinaliza que poderá agir caso não haja uma solução nos próximos dias",
-    "url": "https://www.cnnbrasil.com.br/politica/fachin-espera-solucao-do-caso-de-deltan-no-tse-mas-nao-descarta-intervir/",
-    "date": "2026-12-18T15:25:23+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Lula sinaliza a aliados manter Luiz Marinho no Ministério do Trabalho",
-    "summary": "Guilherme Boulos era cotado para a posição e deve continuar na Secretaria-Geral; presidente ainda avalia desenho da nova Esplanada",
-    "url": "https://www.cnnbrasil.com.br/politica/lula-sinaliza-a-aliados-manter-luiz-marinho-no-ministerio-do-trabalho/",
-    "date": "2026-12-18T15:19:48+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Lula tenta isolar Tarcísio ao montar equipe ministerial, dizem fontes",
-    "summary": "Convites a dirigentes partidários do grupo do governador são vistos como estratégicos por interlocutores",
-    "url": "https://www.cnnbrasil.com.br/politica/lula-tenta-isolar-tarcisio-ao-montar-equipe-ministerial-dizem-fontes/",
-    "date": "2026-12-18T15:17:22+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Paralisação dos rodoviários afeta transporte público em Belo Horizonte",
-    "summary": "Categoria cobra reajuste salarial e movimento provoca atrasos nos ônibus nesta sexta-feira",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/paralisacao-dos-rodoviarios-afeta-transporte-publico-em-belo-horizonte/",
-    "date": "2026-12-18T15:16:57+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Vídeo: Cratera engole ciclovia na zona Norte de São Paulo",
-    "summary": "Asfalto cedeu na avenida Nadir Dias de Figueiredo na Vila Maria e a CET (Companhia de Engenharia de Tráfego) interditou trecho no sentido bairro",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-cratera-engole-ciclovia-na-zona-norte-de-sao-paulo/",
-    "date": "2026-12-18T15:09:11+00:00"
-  },
-  {
-    "source": "Tecnoblog",
-    "category": "Tecnologia",
-    "title": "IA na matemática é eleita descoberta científica do ano",
-    "summary": "Revista Science destacou o uso da tecnologia para resolver problemas matemáticos que resistiam há séculos. IA na matemática é eleita descoberta científica do ano",
-    "url": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
-    "date": "2026-12-18T15:08:27+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Por que o sol destrói seu cabelo sem você notar? Veja o risco oculto",
-    "summary": "Entenda como a radiação ultravioleta e as altas temperaturas agridem a fibra capilar e o couro cabeludo, e saiba como prevenir danos permanentes",
-    "url": "https://www.cnnbrasil.com.br/curiosidades/por-que-o-sol-destroi-seu-cabelo-sem-voce-notar-veja-o-risco-oculto/",
-    "date": "2026-12-18T15:06:45+00:00"
-  },
-  {
-    "source": "Tecnoblog",
-    "category": "Tecnologia",
-    "title": "Motorola Razr 60 cai para menos de R$ 2.900 em até 12x na Amazon",
-    "summary": "Razr 60 (256 GB) traz tela flexível POLED igual à do Razr 70 e 12 GB de RAM; dobrável flip da Motorola recebe desconto de 47% no prazo Motorola Razr 60 cai para menos de R$ 2.900 em até 12x na Amazon",
-    "url": "https://tecnoblog.net/achados/motorola-razr-60-cai-para-menos-de-r-2-900-em-ate-12x-na-amazon/",
-    "date": "2026-12-18T15:05:32+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters",
-    "summary": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
-    "date": "2026-12-18T15:04:11+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Arrecadação federal com lucros e dividendos soma R$ 7,4 bi até novembro",
-    "summary": "Até dezembro, a equipe econômica estima arrecadar ao todo R$ 10,5 bilhões com a tributação do Imposto de Renda sobre o ganho com lucros e dividendos",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/arrecadacao-federal-com-lucros-e-dividendos-soma-r-74-bi-ate-novembro/",
-    "date": "2026-12-18T15:03:56+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Republicanos insistirá em Pomini para Ministério de Portos e Aeroportos",
-    "summary": "Marcos Pereira e Hugo Motta devem selar posição do partido em conversa com Lula até terça-feira",
-    "url": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-portos-e-aeroportos/",
-    "date": "2026-12-18T15:01:08+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "App MRV para Corretores: como organizar leads e priorizar atendimentos",
-    "summary": "Aplicativo reúne informações de potenciais compradores, acompanha oportunidades de venda e utiliza cards de ação para indicar ao corretor quais tarefas exigem atenção primeiro.",
-    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/app-mrv-para-corretores-como-organizar-leads-e-priorizar-atendimentos/",
-    "date": "2026-12-18T15:00:24+00:00"
-  },
-  {
-    "source": "Agência Pública",
-    "category": "Investigativo",
-    "title": "Sete pedidos para sete ondas na virada para 2027",
-    "summary": "Depois de um ano de tirar o fôlego não vamos nos contentar com pouco no ano que vem",
-    "url": "https://apublica.org/2026/12/sete-pedidos-para-sete-ondas-na-virada-para-2027/",
-    "date": "2026-12-18T15:00:00+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Naufrágio na costa da Itália mata seis crianças e oito mulheres migrantes",
-    "summary": "Embarcação vinda da Líbia transportava 49 pessoas e equipes de resgate procuram três desaparecidos em Lampedusa",
-    "url": "https://www.cnnbrasil.com.br/internacional/naufragio-na-costa-da-italia-mata-seis-criancas-e-oito-mulheres-migrantes/",
-    "date": "2026-12-18T14:56:51+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Gol obtém garantia bancária para financiar R$ 2,7 bilhões junto ao BNDES",
-    "summary": "Recurso liberado pelo BNDES utilizará verba do Fundo Nacional de Aviação Civil para apoiar sustentabilidade operacional e custos de combustível",
-    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/gol-obtem-garantia-bancaria-para-financiar-r-27-bilhoes-junto-ao-bndes/",
-    "date": "2026-12-18T14:55:54+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Iraqi leader visits militia stronghold after ordering fighters to disarm - Reuters",
-    "summary": "Iraqi leader visits militia stronghold after ordering fighters to disarm Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-    "date": "2026-12-18T14:55:44+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters",
-    "summary": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
-    "date": "2026-12-18T14:55:35+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Chuvas intensas e frio extremo em Gaza deixa 18 mortos e 500 mil deslocados",
-    "summary": "Tempestades de inverno alagaram mais de 160 mil tendas e provocaram acidentes em abrigos temporários no enclave",
-    "url": "https://www.cnnbrasil.com.br/internacional/chuvas-intensas-e-frio-extremo-em-gaza-deixa-mortos-e-deslocados/",
-    "date": "2026-12-18T14:55:32+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "EUA x Cuba: Há risco de intervenção militar como foi na Venezuela?",
-    "summary": "Reuniões recentes do Pentágono contaram com a presença de autoridades e mobilização de tropas na base de Guantánamo; há risco de ação semelhante à que depôs Nicolás Maduro",
-    "url": "https://www.cnnbrasil.com.br/internacional/eua-cuba-risco-intervencao-venezuela/",
-    "date": "2026-12-18T14:52:50+00:00"
+    "title": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
+    "summary": "Na visão do funcionário, a área não está no caminho certo para resolver questões de segurança ou relativas à interpretabilidade da tecnologia",
+    "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/preocupado-com-a-ia-2o-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes/",
+    "date": "2026-12-19T14:48:10+00:00"
   },
   {
     "source": "Agência Brasil",
     "category": "Brasil",
-    "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-    "summary": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sex",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-    "date": "2026-12-18T14:52:00+00:00"
+    "title": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+    "summary": "O Ministério Público Federal (MPF) decidiu processar um influenciador e as empresas responsáveis pelas redes sociais TikTok, Instagram, Facebook e X em razão de discursos de ódio direcionados à deputada federal eleita Ana Elisa (PT-MG). Com 21 anos na data da posse, Ana Elisa San",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa",
+    "date": "2026-12-19T14:41:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Diego Ribas relembra negociação com Real Madrid: “Foi decepcionante”",
+    "summary": "Ex-meia brasileiro revelou detalhes de uma negociação com o clube espanhol antes de acertar sua transferência para a Juventus, em 2009",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/diego-ribas-relembra-negociacao-com-real-madrid-foi-decepcionante/",
+    "date": "2026-12-19T14:28:59+00:00"
   },
   {
     "source": "Reuters",
     "category": "Brasil e mundo",
-    "title": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption - Reuters",
-    "summary": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel9QUXA0TWhDMm5nb2NYR19iRHhIUGRTSUlqcjBnbmVrNXJFZnNzdk13QWFndEZUejFEUEFCbDlqRXlRemxTVVh5ckhNMWVscl9tNjhpdkVFSlNpTHd0LTZieEpXd2lKM2tvYWk3Rk5YWk44VjBlLXVGVldVNEozN2RzcmRWdzMxZVZEZEdpeG1RY2M5UkVDb0ZlcGdkM3JiWTRoUXloQkl3cC1yakl4MGs2QQ?oc=5",
-    "date": "2026-12-18T14:51:50+00:00"
+    "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
+    "summary": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+    "date": "2026-12-19T14:24:21+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+    "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+    "date": "2026-12-19T14:17:35+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Corinthians tenta acordo com Yuri Alberto para evitar dívida de R$ 162 milhões",
+    "summary": "Atacante acionou o Timão na Justiça alegando atrasos salariais; presidente em exercício tenta mitigar danos e evitar transfer ban",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-tenta-acordo-com-yuri-alberto-para-evitar-divida-de-r-162-milhoes/",
+    "date": "2026-12-19T14:16:46+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Inmet emite alerta laranja para tempestades em quatro estados",
+    "summary": "O Instituto Nacional de Meteorologia (Inmet) colocou, neste sábado (19), quatro estados em alerta laranja para tempestades: Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul. O aviso, válido até as 23h59, representa o grau intermediário entre os três níveis emitid",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
+    "date": "2026-12-19T14:15:00+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
+    "summary": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+    "date": "2026-12-19T14:12:24+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "O que faz uma carícia despertar prazer ou desconforto? A resposta está no cérebro",
+    "summary": "Urologista Dr. Charles Rosenblatt explica como o cérebro interpreta as carícias e por que a mesma forma de tocar pode despertar prazer ou desconforto, dependendo de quem toca, do contexto e do desejo de quem recebe o toque",
+    "url": "https://www.cnnbrasil.com.br/saude/o-que-faz-uma-caricia-despertar-prazer-ou-desconforto-a-resposta-esta-no-cerebro/",
+    "date": "2026-12-19T14:11:52+00:00"
   },
   {
     "source": "BBC News Brasil",
     "category": "Brasil e mundo",
-    "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-    "summary": "À medida que mais empresas são vítimas de vazamentos de dados, veja o que você pode fazer para se proteger.",
-    "url": "https://www.bbc.com/portuguese/articles/cm5y110zqzzxo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T14:48:33+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Citi prevê estagnação de criptomoedas em 2027 devido a ameaça quântica",
-    "summary": "Ameaças da computação quântica e inteligência artificial devem desacelerar a entrada de recursos no setor",
-    "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/citi-preve-estagnacao-de-criptomoedas-em-2027-devido-a-ameaca-quantica/",
-    "date": "2026-12-18T14:47:52+00:00"
-  },
-  {
-    "source": "Tecnoblog",
-    "category": "Tecnologia",
-    "title": "Motorola Razr 70 tem promoção histórica com cupom no Magalu",
-    "summary": "Razr 70 (256 GB) tem câmeras de 50 MP e tela AMOLED flexível de 120 Hz; dobrável da Motorola atinge o menor preço histórico, com desconto de 45% no Pix com cupom Motorola Razr 70 tem promoção histórica com cupom no Magalu",
-    "url": "https://tecnoblog.net/achados/motorola-razr-70-tem-promocao-historica-com-cupom-no-magalu/",
-    "date": "2026-12-18T14:47:02+00:00"
+    "title": "De um eclipse solar deslumbrante ao colapso de um robô atleta caído: 15 das imagens mais marcantes de 2026",
+    "summary": "Um guia histórico e artístico para algumas das fotografias mais surpreendentes do ano — e como elas relembram obras-primas do passado.",
+    "url": "https://www.bbc.com/portuguese/articles/cq7722z722pzo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T14:09:41+00:00"
   },
   {
     "source": "Reuters",
     "category": "Brasil e mundo",
-    "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa - Reuters",
-    "summary": "Drowned infants wash ashore as 15 migrants die off Lampedusa Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
-    "date": "2026-12-18T14:44:44+00:00"
+    "title": "Mexican waterways choked with waste from booming tequila industry - Reuters",
+    "summary": "Mexican waterways choked with waste from booming tequila industry Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
+    "date": "2026-12-19T14:09:32+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
+    "summary": "A TV Brasil exibe neste sábado (19) Oiapoque: educação bilíngue na fronteira , episódio inédito do Caminhos da Reportagem que mostra o lugar em que Brasil e Guiana Francesa se encontram e onde português e francês se misturam. A partir desta semana, o programa jornalístico ganha m",
+    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira",
+    "date": "2026-12-19T14:06:00+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Dr. Kalil: vida após o câncer requer cuidados físicos e emocionais",
-    "summary": "Tema é debatido no programa \"CNN Sinais Vitais - Dr. Kalil Entrevista\" de sábado (19); assista às 19h30, na CNN Brasil",
-    "url": "https://www.cnnbrasil.com.br/saude/dr-kalil-vida-apos-o-cancer-requer-cuidados-fisicos-e-emocionais/",
-    "date": "2026-12-18T14:44:01+00:00"
+    "title": "Quem é Ethan Ewing: rival de Gabriel Medina em bateria que vale o título da WSL",
+    "summary": "Surfista australiano estreou na elite em 2017 e já venceu três etapas de CT (Championship Tour) na carreira",
+    "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/quem-e-ethan-ewing-rival-de-gabriel-medina-em-bateria-que-vale-o-titulo-da-wsl/",
+    "date": "2026-12-19T14:04:50+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Canetas emagrecedoras: facetas do duelo de custo e benefício a longo prazo",
-    "summary": "Médicos estimam que 65% dos pacientes abandonam a terapia ou não mantêm a dose por falta de dinheiro; sem o remédio, quilos e problemas de saúde tendem a retornar",
-    "url": "https://www.cnnbrasil.com.br/saude/canetas-emagrecedoras-facetas-do-duelo-de-custo-e-beneficio-a-longo-prazo/",
-    "date": "2026-12-18T14:43:03+00:00"
+    "title": "Como abrir conta MEI no Inter? Veja o passo a passo e conheça os benefícios",
+    "summary": "Microempreendedores podem solicitar a abertura da conta digital pelo aplicativo ou site; processo inclui o envio de dados da empresa, validação de identidade e análise cadastral",
+    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/como-abrir-conta-mei-no-inter-veja-o-passo-a-passo-e-conheca-os-beneficios/",
+    "date": "2026-12-19T14:00:43+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Como os programas sociais chegam a milhões de famílias",
-    "summary": "Balanço de 2023 a 2026 mostra como as iniciativas do Ministério do Desenvolvimento Social contribuem para o orçamento doméstico, o acesso a cuidados e a geração de renda",
-    "url": "https://www.cnnbrasil.com.br/branded-content/noticias/como-os-programas-sociais-chegam-a-milhoes-de-familias/",
-    "date": "2026-12-18T14:42:46+00:00"
+    "title": "Como lavar o liquidificador sem deixar gordura junto à lâmina",
+    "summary": "Descubra como lavar copo, tampa e peças removíveis com o produto certo, além de cuidar das bordas e da base elétrica",
+    "url": "https://www.cnnbrasil.com.br/comportamento/como-lavar-o-liquidificador-sem-deixar-gordura-junto-a-lamina/",
+    "date": "2026-12-19T14:00:32+00:00"
   },
   {
     "source": "CNN Brasil",
     "category": "Brasil e mundo",
-    "title": "Corinthians: Justiça autoriza posse provisória de Sergio Janikian",
-    "summary": "Janikian e chapas eleitas para o Conselho Deliberativo assumem provisoriamente, mas eleição ainda é questionada pela Justiça",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-justica-autoriza-posse-provisoria-de-sergio-janikian/",
-    "date": "2026-12-18T14:41:06+00:00"
+    "title": "“Contrato da morte”: Os imigrantes do sul da Ásia enganados para lutar pela Rússia na guerra com a Ucrânia",
+    "summary": "Homens do sul asiatico relatam terem sido convencidos a ir para o país com promessas de emprego na área de construção civil, porém, poucos dias após chegarem em território russo, foram levados para o campo de guerra com a Ucrânia",
+    "url": "https://www.cnnbrasil.com.br/internacional/contrato-da-morte-os-imigrantes-do-sul-da-asia-enganados-para-lutar-pela-russia-na-guerra-com-a-ucrania/",
+    "date": "2026-12-19T14:00:05+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Eisenkot diz que Israel vai continuar com presença militar “mais forte possível” em Gaza",
+    "summary": "Saída das tropas israelenses de enclave é uma das demandas da comunidade internacional que pede por cessar-fogo",
+    "url": "https://www.cnnbrasil.com.br/internacional/eisenkot-diz-que-israel-vai-continuar-com-presenca-militar-mais-forte-possivel-em-gaza/",
+    "date": "2026-12-19T13:52:57+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Cuba acusa Estados Unidos de causar sofrimento com novas sanções econômicas",
+    "summary": "Ministro Bruno Rodríguez afirma que Washington incluiu entidades do país em lista de punições e reafirma disposição para diálogo respeitoso",
+    "url": "https://www.cnnbrasil.com.br/internacional/cuba-acusa-estados-unidos-de-causar-sofrimento-com-novas-sancoes-economicas/",
+    "date": "2026-12-19T13:44:27+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
+    "summary": "O Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou uma seleção pública de Soluções Tecnológicas para Cooperativas de Reciclagem. O edital foi divulgado nesta sexta-feira (18) pela Financiadora de Estudos e Projetos (Finep), instituição vinculada ao MCTI, durante a ExpoC",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem",
+    "date": "2026-12-19T13:43:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Veto de Trump sobre arquivos de Epstein divide Casa Branca; aliados temem consequências políticas",
+    "summary": "Integrantes do governo relatam apreensão com a postura do círculo próximo de evitar contestar decisões controversas do presidente",
+    "url": "https://www.cnnbrasil.com.br/internacional/veto-de-trump-sobre-arquivos-de-epstein-divide-casa-branca-aliados-temem-consequencias-politicas/",
+    "date": "2026-12-19T13:41:38+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
+    "summary": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+    "date": "2026-12-19T13:40:09+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override - Reuters",
+    "summary": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
+    "date": "2026-12-19T13:33:45+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
+    "summary": "A Receita Federal apreendeu, nesta semana, três contêineres vindos da China, com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas foram interceptadas nos portos do Rio de Janeiro e de Itaguaí, na Região Metropolitana, e estão avaliadas em aproxima",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
+    "date": "2026-12-19T13:30:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "França mobiliza 70 mil policiais antes de novos protestos estudantis",
+    "summary": "Governo proíbe marchas perto de áreas comerciais para evitar saques e conter a violência durante as compras de fim de ano",
+    "url": "https://www.cnnbrasil.com.br/internacional/franca-mobiliza-70-mil-policiais-antes-de-novos-protestos-estudantis/",
+    "date": "2026-12-19T13:28:38+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+    "summary": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+    "date": "2026-12-19T13:26:20+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Grief and anger mount as death toll rises to 50 in India mine blast - Reuters",
+    "summary": "Grief and anger mount as death toll rises to 50 in India mine blast Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+    "date": "2026-12-19T13:24:10+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Após pedido público, Mourinho fecha porta para saída de Endrick do Real Madrid",
+    "summary": "Técnico afirma que pedido do brasileiro por mais minutos reforçou decisão de mantê-lo no elenco",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/apos-pedido-publico-mourinho-fecha-porta-para-saida-de-endrick-do-real-madrid/",
+    "date": "2026-12-19T13:19:33+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Homem invade casa da ex com machado, se esconde embaixo da cama e é preso por tentativa de feminicídio em SP",
+    "summary": "Suspeito de 44 anos foi encontrado pela Polícia Militar no imóvel da vítima, na zona norte da capital; estado registrou 210 feminicídios entre janeiro e outubro de 2026",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-invade-casa-da-ex-com-machado-se-esconde-embaixo-da-cama-e-e-preso-por-tentativa-de-feminicidio-em-sp/",
+    "date": "2026-12-19T13:17:15+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "PoderData: 66% apoiam corte de gastos para equilibrar contas públicas; 22% são contra",
+    "summary": "Levantamento divulgado neste sábado (19) ouviu 2.400 pessoas de todo o país entre os dias 12 e 15 de dezembro; margem de erro é de dois pontos percentuais, para mais ou para menos",
+    "url": "https://www.cnnbrasil.com.br/politica/poderdata-66-apoiam-corte-de-gastos-para-equilibrar-contas-publicas-22-sao-contra/",
+    "date": "2026-12-19T13:12:18+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
+    "summary": "Romanian president blames Russia for drone strikes on ships in the Black Sea Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+    "date": "2026-12-19T13:12:12+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Entenda por que a trégua de fim de ano entre Rússia e Ucrânia prevê dois Natais diferentes",
+    "summary": "Diferentemente do feriado celebrado no Ocidente, a data oficial da celebração natalina dentro da Igreja Ortodoxa ocorre em janeiro, devido à utilização do calendário juliano em seus ritos",
+    "url": "https://www.cnnbrasil.com.br/internacional/por-que-a-tregua-de-fim-de-ano-entre-russia-e-ucrania-preve-dois-natais/",
+    "date": "2026-12-19T13:00:57+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Escala 5×2 impacta agro com contratação difícil para frigoríficos, avalia entidade",
+    "summary": "Implementação da nova jornada preocupa setor agropecuário com dificuldades de contratação e impacto nas cadeias de proteína animal",
+    "url": "https://www.cnnbrasil.com.br/agro/escala-5x2-impacta-agro-com-contratacao-dificil-para-frigorificos-avalia-entidade/",
+    "date": "2026-12-19T13:00:31+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Desconto do 13º e FGTS: como juntar recursos e comprar seu apartamento MRV",
+    "summary": "Campanha de dezembro da construtora oferece abatimento de até R$ 3 mil no preço do imóvel; saldo do Fundo de Garantia e dinheiro próprio também podem ajudar a reduzir o valor financiado.",
+    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/desconto-do-13o-e-fgts-como-juntar-recursos-e-comprar-seu-apartamento-mrv/",
+    "date": "2026-12-19T13:00:28+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest - Reuters",
+    "summary": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
+    "date": "2026-12-19T12:52:02+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Rio alerta para mudança na circulação do vírus da Influenza A",
+    "summary": "A baixa cobertura vacinal contra o vírus Influenza A levou a Secretaria de Estado de Saúde (SES-RJ) a divulgar um alerta sobre a mudança no perfil de circulação do vírus no estado do Rio de Janeiro. Segundo dados da vigilância de Síndrome Respiratória Aguda Grave (SRAG) atualizad",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a",
+    "date": "2026-12-19T12:48:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Com juros apertados, BC mostra confiança em levar inflação à meta em 2028, diz economista",
+    "summary": "Relatório de Política Montária mostra que autoridade monetária vê em 67% a chance de a inflação ultrapassar o teto da meta em dezembro de 2027",
+    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-juros-apertados-bc-mostra-confianca-em-levar-inflacao-a-meta-em-2028-diz-economista/",
+    "date": "2026-12-19T12:40:00+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+    "summary": "A Receita Federal avançou na condução de transações tributárias que somam aproximadamente R$ 30 bilhões em créditos fiscais envolvendo o Grupo Americanas, do setor de varejo, e a Raízen, que atua nos segmentos de energia e agronegócio. As negociações representam um marco na recup",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
+    "date": "2026-12-19T12:24:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "PoderData: 47% rejeitam corte de recursos para programas sociais; 45% são favoráveis",
+    "summary": "Pesquisa divulgada neste sábado (19) ouviu 2.400 pessoas de todo o país entre os dias 12 e 15 de dezembro; margem de erro é de dois pontos percentuais, para mais ou para menos",
+    "url": "https://www.cnnbrasil.com.br/politica/poderdata-47-rejeitam-corte-de-recursos-para-programas-sociais-45-sao-favoraveis/",
+    "date": "2026-12-19T12:11:32+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+    "summary": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+    "date": "2026-12-19T12:10:28+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music",
+    "summary": "Para homenagear a saudosa cantora Leny Andrade, ícone da música nacional e do jazz que deixou um legado inesquecível, marcado por sua voz inconfundível e interpretações memoráveis, o programa Cena Musical apresenta o show exclusivo \"Leny Sempre Presente\" neste sábado (19), às 23h",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
+    "date": "2026-12-19T12:04:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Análise: Trump tratar caso Epstein como algo pessoal é receita para o desastre",
+    "summary": "Presidente americano vetou projeto de lei que visava liberação de mais documentos da investigação, apesar de a medida ser apoiada tanto por democratas quanto por republicanos no Congresso dos EUA",
+    "url": "https://www.cnnbrasil.com.br/internacional/analise-trump-tratar-caso-epstein-como-algo-pessoal-e-receita-para-o-desastre/",
+    "date": "2026-12-19T12:00:08+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+    "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+    "date": "2026-12-19T11:57:14+00:00"
+  },
+  {
+    "source": "BBC News Brasil",
+    "category": "Brasil e mundo",
+    "title": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+    "summary": "Em 2023, duas amigas perceberam no TikTok que os picles estavam virando moda entre a geração Z. Inspiradas pela crescente paixão pelo petisco, decidiram lançar sua própria marca de picles",
+    "url": "https://www.bbc.com/portuguese/articles/cm79227x9018o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T11:55:57+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Brasileirão 2026 teve R$ 539 milhões em bilheteria e 9,5 milhões de torcedores nos estádios",
+    "summary": "Levantamento de 380 boletins financeiros da Série A revela renda líquida de R$ 308,5 milhões; Flamengo lidera lucro",
+    "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/brasileirao-2026-teve-r-539-milhoes-em-bilheteria-e-95-milhoes-de-torcedores-nos-estadios/",
+    "date": "2026-12-19T11:47:00+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+    "summary": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do Ministério das Comunicações. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso à rede,",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+    "date": "2026-12-19T11:42:00+00:00"
+  },
+  {
+    "source": "Agência Brasil",
+    "category": "Brasil",
+    "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+    "summary": "Os aeroportos brasileiros devem movimentar mais de 8,5 milhões de passageiros deste sábado (19) até 5 de janeiro de 2027. A estimativa é do Ministério do Turismo, com base em projeções das principais concessionárias aeroportuárias do país. O aumento da circulação de viajantes dur",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+    "date": "2026-12-19T11:32:00+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Corinthians planeja reformar ataque para 2027; entenda",
+    "summary": "Diretoria do Timão monitora mercado para setor ofensivo diante de saídas, mas enfrenta transfer bans por dívidas na Fifa",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-planeja-reformar-ataque-para-2027-entenda/",
+    "date": "2026-12-19T11:22:49+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Palmeiras foca em contratações de jovens do futebol brasileiro",
+    "summary": "Clube prioriza atletas que atuam no país e nascidos aqui, mas sofre com inflação do mercado e críticas de Abel Ferreira. Veja os alvos",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-foca-em-contratacoes-de-jovens-do-futebol-brasileiro/",
+    "date": "2026-12-19T11:15:50+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls - Reuters",
+    "summary": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5",
+    "date": "2026-12-19T11:15:35+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Conflitos globais estão em ascensão, aponta novo relatório",
+    "summary": "Ataques com drones foram registrados em mais de um quarto dos países do mundo; análise da CNN também estimou que o número de incidentes com veículos aéreos não-tripulados em todo o mundo aumentou 72%",
+    "url": "https://www.cnnbrasil.com.br/internacional/conflitos-globais-estao-em-ascensao-aponta-novo-relatorio/",
+    "date": "2026-12-19T11:00:23+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Fire at Safran's aerospace plant in eastern France is under control, authorities say - Reuters",
+    "summary": "Fire at Safran's aerospace plant in eastern France is under control, authorities say Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
+    "date": "2026-12-19T10:53:24+00:00"
+  },
+  {
+    "source": "BBC News Brasil",
+    "category": "Brasil e mundo",
+    "title": "Fabrício Carpinejar: 'Há pessoas mais casadas com o celular do que com o outro, sentem mais a perda dele do que o fim do relacionamento'",
+    "summary": "Em entrevista à BBC News Brasil, o escritor fala sobre nostalgia, vício em celular, luto e o cuidado com os pais idosos",
+    "url": "https://www.bbc.com/portuguese/articles/ck9q8p49zlwxo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T10:40:03+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Australian retailers Kmart, Aldi disclose cyberattacks - Reuters",
+    "summary": "Australian retailers Kmart, Aldi disclose cyberattacks Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5",
+    "date": "2026-12-19T10:02:30+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Democratas desafiam narrativa de Trump sobre invasão do Capitólio; entenda",
+    "summary": "Presidente americano tem tentado retratar responsáveis por invasão de 6 de janeiro de 2021 como vítimas de perseguição injusta; oposição questiona envolvimento do republicano",
+    "url": "https://www.cnnbrasil.com.br/internacional/democratas-desafiam-narrativa-de-trump-sobre-invasao-do-capitolio-entenda/",
+    "date": "2026-12-19T10:00:32+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+    "summary": "US Treasury lifts sanctions on six companies and nine tankers Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+    "date": "2026-12-19T09:17:43+00:00"
+  },
+  {
+    "source": "CNN Brasil",
+    "category": "Brasil e mundo",
+    "title": "Correção nos EUA e pacote fiscal puxam Bolsa para baixo em dezembro",
+    "summary": "Principal índie do mercado doméstico soma mais de 7% de queda no mês",
+    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/correcao-nos-eua-e-pacote-fiscal-puxam-bolsa-para-baixo-em-dezembro/",
+    "date": "2026-12-19T09:10:24+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
+    "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+    "date": "2026-12-19T09:00:32+00:00"
+  },
+  {
+    "source": "Agência Pública",
+    "category": "Investigativo",
+    "title": "Retrospectiva 2026: um ano de muitas viradas",
+    "summary": "A Pública completou 15 anos e trabalhou incansavelmente para cobrir esse ano histórico",
+    "url": "https://apublica.org/2026/12/retrospectiva-2026-um-ano-de-muitas-viradas/",
+    "date": "2026-12-19T09:00:00+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations - Reuters",
+    "summary": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
+    "date": "2026-12-19T08:52:44+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "India watchdog proposes social media curbs, not ban, for children - Reuters",
+    "summary": "India watchdog proposes social media curbs, not ban, for children Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+    "date": "2026-12-19T08:27:52+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
+    "summary": "Trump administration moves to send Israel $7 billion in arms, NY Times reports Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+    "date": "2026-12-19T06:27:56+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters",
+    "summary": "Trump presses South Korea on trade gap, troop costs at summit Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+    "date": "2026-12-19T05:28:19+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Anthropic expands Claude safeguards on AI research - Reuters",
+    "summary": "Anthropic expands Claude safeguards on AI research Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+    "date": "2026-12-19T05:19:09+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters",
+    "summary": "FAA officials push for AI to take some air traffic control duties, NYT reports Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+    "date": "2026-12-19T05:18:58+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Rubio lays groundwork to deport Somali refugees from US - Reuters",
+    "summary": "Rubio lays groundwork to deport Somali refugees from US Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+    "date": "2026-12-19T03:52:12+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
+    "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+    "date": "2026-12-19T02:34:43+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster - Reuters",
+    "summary": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+    "date": "2026-12-19T01:20:26+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Trump administration sued over use of airline passenger data for immigration arrests - Reuters",
+    "summary": "Trump administration sued over use of airline passenger data for immigration arrests Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGpvQVF1TmlGbzFFbnVDM0hwemJULXl6UUtmWENXZF9sbEQzdjFyNjcwRUNIR1FQdHQ4YzJfX2ZYMFVYMkI1bEdjVVlnR1NHSzFzS3hyX3ZzMTZCdDJTQVZoRm1OZktaQzU5eDhldjlVZFUyRlZrVnc2U2NNdVdkUHcwUDc0WTVkb2RYZldZcnoyR1QxRk5ZNmhVTkJNemNHeFcwZzA2X3hXeEstazdoUVNuY0VNS2xfOEN1UHpKbjlnUjV0d3BneEtn?oc=5",
+    "date": "2026-12-19T01:11:36+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
+    "summary": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+    "date": "2026-12-19T00:34:13+00:00"
+  },
+  {
+    "source": "Reuters",
+    "category": "Brasil e mundo",
+    "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
+    "summary": "Russia accuses Ukraine of Black Sea escalation Reuters",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+    "date": "2026-12-19T00:33:43+00:00"
   },
   {
     "source": "Nexo Jornal",
     "category": "Brasil",
-    "title": "Palavras Cruzadas do ‘Nexo’: retrospectiva de 2026",
-    "summary": "Eleição, Copa do Mundo, guerra no Irã e a primeira medalha do Brasil nos Jogos de Inverno",
-    "url": "https://www.nexojornal.com.br/interativo/2026/12/18/palavras-cruzadas-nexo-retrospectiva",
-    "date": "2026-12-18T14:39:09+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "PoderData: 65% desaprovam trabalho da Câmara dos Deputados; 64%, do Senado",
-    "summary": "Desaprovação do trabalho dos senadores e dos deputados aumenta numericamente de acordo com a renda familiar e o nível de escolaridade dos entrevistados",
-    "url": "https://www.cnnbrasil.com.br/politica/poderdata-65-desaprovam-trabalho-da-camara-dos-deputados-64-do-senado/",
-    "date": "2026-12-18T14:37:43+00:00"
+    "title": "O que desafia o Brasil na redução de defasagens nas escolas",
+    "summary": "Estudo identifica avanços na institucionalização de medidas, mas aponta dificuldades para transformar política do governo federal em mudanças concretas na sala de aula Aluno realizando atividade escolar Creative Commons A recomposição das aprendizagens tem ganhado espaço na agend",
+    "url": "https://www.nexojornal.com.br/expresso/2026/12/18/escola-estadual-colegio-educacao-brasil",
+    "date": "2026-12-18T23:42:53+00:00"
   },
   {
     "source": "Reuters",
     "category": "Brasil e mundo",
-    "title": "S&P 500, Nasdaq open subdued as Micron results halt AI rally - Reuters",
-    "summary": "S&P 500, Nasdaq open subdued as Micron results halt AI rally Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-    "date": "2026-12-18T14:36:05+00:00"
+    "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters",
+    "summary": "UN to pick caretaker chief after no deal on secretary-general, diplomat says Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
+    "date": "2026-12-18T23:39:41+00:00"
   },
   {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Brasil assina acordo com empresa sueca para comprar 16 novos caças Gripen",
-    "summary": "Com o termo aditivo, Saab irá entregar 52 aeronaves ao governo brasileiro até 2036; termo foi assinado com Ministério da Defesa",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-novos-cacas-gripen/",
-    "date": "2026-12-18T14:35:20+00:00"
+    "source": "Nexo Jornal",
+    "category": "Brasil",
+    "title": "Regular plataformas é bom para o mercado, os usuários e a soberania",
+    "summary": "Proposta aprovada no Congresso integra a regulação dos mercados digitais ao sistema de defesa da concorrência e fortalece a autoridade brasileira para organizá-los conforme seus objetivos de desenvolvimento O pequeno comerciante de bairro, os maiores grupos empresariais e os cons",
+    "url": "https://www.nexojornal.com.br/ensaio/2026/12/18/internet-plataforma-digital-mercado-regulacao",
+    "date": "2026-12-18T22:46:08+00:00"
   },
   {
-    "source": "CNN Brasil",
+    "source": "BBC News Brasil",
     "category": "Brasil e mundo",
-    "title": "Bancos centrais entram em 2027 em ritmos diferentes de aperto monetário",
-    "summary": "Decisões das autoridades divergiram da postura adotada por bancos centrais europeus que enfrentam incertezas econômicas",
-    "url": "https://www.cnnbrasil.com.br/economia/bancos-centrais-entram-em-2027-em-ritmos-diferentes-de-aperto-monetario/",
-    "date": "2026-12-18T14:31:29+00:00"
-  },
-  {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Renovações de Pedro e Léo Pereira travam no Flamengo",
-    "summary": "Contratos de Pedro e Léo Pereira vencem em dezembro de 2027; direção suspendeu negociações após saídas",
-    "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/renovacoes-de-pedro-e-leo-pereira-travam-no-flamengo/",
-    "date": "2026-12-18T14:30:17+00:00"
+    "title": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
+    "summary": "Mangione se declarou culpado em agosto pelo assassinato de Brian Thompson, em dezembro de 2024. Thompson era CEO da UnitedHealthcare, uma das maiores empresas de plano de saúde dos EUA.",
+    "url": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T21:49:26+00:00"
   },
   {
     "source": "Tecnoblog",
     "category": "Tecnologia",
-    "title": "iPhone 16 Plus (256 GB) tem a maior queda de preço vista pela curadoria",
-    "summary": "iPhone 16 Plus (256 GB) com tela OLED de 120 Hz e câmera de 48 MP atinge o menor preço que já vimos, com desconto de 45% no Pix na Amazon iPhone 16 Plus (256 GB) tem a maior queda de preço vista pela curadoria",
-    "url": "https://tecnoblog.net/achados/iphone-16-plus-256-gb-tem-a-maior-queda-de-preco-vista-pela-curadoria/",
-    "date": "2026-12-18T14:28:56+00:00"
+    "title": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
+    "summary": "Novo smartwatch da Garmin voltado principalmente para corredores traz tela AMOLED, bateria para até 13 dias, métricas de desempenho e recursos para recuperação Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
+    "url": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/",
+    "date": "2026-12-18T21:47:58+00:00"
   },
   {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan - Reuters",
-    "summary": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5",
-    "date": "2026-12-18T14:27:14+00:00"
+    "source": "Nexo Jornal",
+    "category": "Brasil",
+    "title": "Leite integral ou desnatado: removemos a gordura errada?",
+    "summary": "Por muito tempo, a nutrição estudou os alimentos de maneira relativamente reducionista. Nosso organismo não funciona como uma simples calculadora Leite Letícia Fracalossi / Unsplash Durante décadas, milhões de consumidores foram ao supermercado convencidos de que escolher uma emb",
+    "url": "https://www.nexojornal.com.br/externo/2026/12/18/leite-integral-ou-leite-desnatado-melhor-pra-saude",
+    "date": "2026-12-18T21:33:31+00:00"
   },
   {
-    "source": "CNN Brasil",
-    "category": "Brasil e mundo",
-    "title": "Trabalhadores terceirizados pela BYD relatam ameaça de morte após protesto",
-    "summary": "Trabalhadores que subiram no telhado da fábrica em Camaçari foram encontrados em Sergipe; PF identificou irregularidades trabalhistas e encaminhou relato de ameaça à Polícia Civil",
-    "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/funcionarios-chineses-da-byd-relatam-ameaca-de-morte-apos-protesto-na-bahia/",
-    "date": "2026-12-18T14:24:17+00:00"
+    "source": "Nexo Jornal",
+    "category": "Brasil",
+    "title": "O que estudos dizem sobre a redução da maioridade penal",
+    "summary": "Diminuição da idade mínima para responsabilização civil e penal avança na Câmara, mas votação em plenário é adiada para 2027. O ‘Nexo’ resume os principais trabalhos acadêmicos sobre o tema A Câmara dos Deputados adiou para 2027 a votação sobre a redução da maioridade penal. No i",
+    "url": "https://www.nexojornal.com.br/expresso/2026/12/18/votacao-reducao-da-maioridade-penal-geraldo-alckmin-seguranca-publica",
+    "date": "2026-12-18T21:30:26+00:00"
+  },
+  {
+    "source": "Nexo Jornal",
+    "category": "Brasil",
+    "title": "A vida e a obra de Graciliano Ramos, segundo seu biógrafo",
+    "summary": "Crítico literário Wander Melo Miranda fala da biografia que lançou em 2026 sobre o escritor alagoano e do percurso na UFMG, onde é professor emérito O crítico literário Wander Melo Miranda ao lado da capa da biografia que lançou em 2026 Divulgação/Márcia Charnizon / Companhia das",
+    "url": "https://www.nexojornal.com.br/externo/2026/12/18/graciliano-ramos-livros-biografia-wender-melo-miranda",
+    "date": "2026-12-18T21:25:54+00:00"
   },
   {
     "source": "Tecnoblog",
     "category": "Tecnologia",
-    "title": "WhatsApp testa nova barra de mensagens no iPhone",
-    "summary": "Mensageiro reorganiza os botões da interface de conversas para liberar mais espaço para digitação. WhatsApp testa nova barra de mensagens no iPhone",
-    "url": "https://tecnoblog.net/noticias/whatsapp-testa-nova-barra-de-mensagens-no-iphone/",
-    "date": "2026-12-18T14:05:36+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
-    "summary": "O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida pelos médicos é R$ 14,1 mil bruta . A seleção",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
-    "date": "2026-12-18T13:58:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "German upper house supports review that could lead to AfD ban - Reuters",
-    "summary": "German upper house supports review that could lead to AfD ban Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzRsTGdkZXdYSnRlaVlwUWVLVVUzTnJLRTVnanBCdzRhWWZSQlJ6ekZUbWdLbVR5YV9oeklZR2EweWxnMVNZaEV0dHpLcHpZNnFXand0YlppMDR6b2RPVDRCaUJhcXEyQzgzeG5wc1lTVmJleXhjbW9xVmN0ZzM2aUlBUklEVnh4YTZySFEzWmtBXzFDa3Z6bHJRYXU3VG5NSVdtcFoyNGFtV29TTEhCWA?oc=5",
-    "date": "2026-12-18T13:54:30+00:00"
+    "title": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
+    "summary": "Echo Dot (2026) com alto-falante potente recebe ótimo desconto com opção de pagamento parcelado na Amazon Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
+    "url": "https://tecnoblog.net/achados/novo-echo-dot-com-alexa-sai-r-300-mais-barato-em-ate-10x-com-cupom/",
+    "date": "2026-12-18T20:52:07+00:00"
   },
   {
     "source": "Tecnoblog",
     "category": "Tecnologia",
-    "title": "iPhone Air (1 TB) tem oferta agressiva com 49% OFF no Mercado Livre",
-    "summary": "iPhone Air 1 TB tem chip A19 Pro e câmera principal de 48 MP; celular fininho da Apple alcança o menor preço que já vimos no Pix e chega a tempo do Natal iPhone Air (1 TB) tem oferta agressiva com 49% OFF no Mercado Livre",
-    "url": "https://tecnoblog.net/achados/iphone-air-1-tb-tem-oferta-agressiva-com-49-off-no-mercado-livre/",
-    "date": "2026-12-18T13:53:42+00:00"
+    "title": "Chega pro Natal: Galaxy Z Fold 8 atinge menor preço que já vimos",
+    "summary": "Galaxy Z Fold 8 (256 GB) traz alto desempenho, bateria de longa duração e novo formato passaporte; oferta de hoje no Mercado Livre supera até a Black Friday Chega pro Natal: Galaxy Z Fold 8 atinge menor preço que já vimos",
+    "url": "https://tecnoblog.net/achados/chega-pro-natal-galaxy-z-fold-8-atinge-menor-preco-que-ja-vimos/",
+    "date": "2026-12-18T20:40:43+00:00"
   },
   {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro",
-    "summary": "A Polícia Federal (PF) prendeu, na noite de quinta-feira (17), em Brasília, o empresário Leonardo Valverde, apontado como elo entre Daniel Vorcaro, ex-dono do Banco Master, e Ibaneis Rocha, ex-governador do Distrito Federal. Valverde se entregou à PF por volta das 22h30, após ret",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
-    "date": "2026-12-18T13:41:00+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
-    "summary": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na compara",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
-    "date": "2026-12-18T13:27:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Qualcomm confirms job cuts amid smartphone chip slump - Reuters",
-    "summary": "Qualcomm confirms job cuts amid smartphone chip slump Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkVTMVY5V2lpdmU5QnpnMmNOQ2ptQS1Lb0ZhN2d6eGNKMWpMTDlINUYtdU81eUhlYjdOVENtcjlZT0VjUUFITkFpNnc1ZlNYeWFBaGhGakhuU3FzMWtDeWREYy1neGRTdnR2VHlsSTM2a0xDQ2haYkl5amJWYVB3VS1iVzJacEhJR3FaZjREMjl0ZFUzZ0p5WGVBZw?oc=5",
-    "date": "2026-12-18T13:16:48+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa",
-    "summary": "Em 2023, entre as 56,1 milhões de mulheres de 15 a 49 anos, 68,7% avaliaram seu estado de saúde física como muito bom ou bom; em relação à saúde mental, 64,8% classificaram seu estado de saúde da mesma forma. Do contingente de 66,8 milhões de homens de 15 a 59 anos, 75,3% avaliar",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa",
-    "date": "2026-12-18T13:03:00+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
-    "summary": "No Brasil, 4 milhões de mulheres com idade entre 15 e 49 anos sofreram a primeira violência sexual até os 9 anos de idade e outras 2,7 milhões tinham entre 10 e 13 anos. Na mesma faixa etária, mais de 2 milhões de mulheres vivenciaram a primeira agressão sexual entre 14 e 18 anos",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
-    "date": "2026-12-18T13:01:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
-    "summary": "'Offered a job, not a war': Southeast Asians duped into Russia's fight Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-    "date": "2026-12-18T12:59:57+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters",
-    "summary": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-    "date": "2026-12-18T12:57:16+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
-    "summary": "Duas manchas de óleo foram avistadas no mar próximo ao litoral sul da Paraíba por satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) para monitorar um possível derramamento da substância por embarcação. Os primeiros indícios",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
-    "date": "2026-12-18T12:51:00+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "Fachin faz apelo para TSE definir situação de Dallagnol",
-    "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, fez um apelo para que o Tribunal Superior Eleitoral (TSE) convoque uma sessão plenária virtual de urgência para julgar, “no mais breve espaço de tempo possível”, a regularidade da candidatura do ex-procurador ",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol",
-    "date": "2026-12-18T12:43:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Yellow Cake and SPUT in talks to create $10 billion uranium fund - Reuters",
-    "summary": "Yellow Cake and SPUT in talks to create $10 billion uranium fund Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
-    "date": "2026-12-18T12:34:12+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
-    "summary": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
-    "date": "2026-12-18T12:33:37+00:00"
+    "source": "Tecnoblog",
+    "category": "Tecnologia",
+    "title": "Melhor monitor de 27 polegadas curvo em 2026: 10 modelos para maior imersão",
+    "summary": "De monitores QHD de 165Hz a telas competitivas de até 300Hz, veja os os prós e contras dos principais monitores curvos de 27 polegadas à venda no Brasil em 2026 Melhor monitor de 27 polegadas curvo em 2026: 10 modelos para maior imersão",
+    "url": "https://tecnoblog.net/guias/monitor-27-polegadas-curvo/",
+    "date": "2026-12-18T20:26:29+00:00"
   },
   {
     "source": "BBC News Brasil",
     "category": "Brasil e mundo",
-    "title": "Cecília Meireles: a poeta que não aceitou ser chamada de poetisa",
-    "summary": "Uma das maiores escritoras brasileiras, Cecília Meireles rejeitava o termo “poetisa”, que considerava depreciativo. Entenda por quê e conheça sua trajetória.",
-    "url": "https://www.bbc.com/portuguese/articles/ckx2qzw4eg7zo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T12:19:52+00:00"
+    "title": "A batalha por justiça após a morte de moderadora de redes sociais na Espanha",
+    "summary": "A família de Inés Mendoza afirmou que ela morreu devido ao trauma sofrido em decorrência de seu trabalho como moderadora.",
+    "url": "https://www.bbc.com/portuguese/articles/c6vg220rmm19o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T20:20:10+00:00"
   },
   {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Rule of law key for advancing Ukraine's EU membership talks, commissioner says - Reuters",
-    "summary": "Rule of law key for advancing Ukraine's EU membership talks, commissioner says Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW9WUHhWWDFSa0N0MXBQN2xfRnZ0X2pGcWpVeFpCQ09uYmxTNmh5VUhDSmVFOTlTRWg1SVFlNE95OS1vdXh0aFNKWkRMNWdYY1N5S3NqLUt3OUhfb3V1RnNJZkV4M2pvck9KM3Vvdm1teWloM2xIQktVZE5keUFMZ0FvMjhmZWJkT0MxN0dtU21BSUtZODB4bWFXR1V6YWVSeXp0Y0ZHX09Nb2QxTUpfUA?oc=5",
-    "date": "2026-12-18T12:19:28+00:00"
+    "source": "Tecnoblog",
+    "category": "Tecnologia",
+    "title": "Melhor headset em 2026: 10 modelos para trabalho ou lazer",
+    "summary": "Encontre o headset ideal para reuniões, atendimento, home office ou jogos; guia reúne modelos que entregam boa qualidade de som, microfone e conforto Melhor headset em 2026: 10 modelos para trabalho ou lazer",
+    "url": "https://tecnoblog.net/guias/melhor-headset/",
+    "date": "2026-12-18T20:14:13+00:00"
   },
   {
-    "source": "BBC News Brasil",
-    "category": "Brasil e mundo",
-    "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-    "summary": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF. Fachin pediu 'prudência' e 'contenção' a ministros.",
-    "url": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T12:03:05+00:00"
+    "source": "Tecnoblog",
+    "category": "Tecnologia",
+    "title": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+    "summary": "Hiroki Totoki afirmou que o PlayStation 5 chegou a 100 milhões de unidades vendidas. Sucessor segue sem previsão. PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+    "url": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
+    "date": "2026-12-18T20:02:49+00:00"
   },
   {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "China confirms first MERS cases since 2015, with one death - Reuters",
-    "summary": "China confirms first MERS cases since 2015, with one death Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-    "date": "2026-12-18T11:56:32+00:00"
-  },
-  {
-    "source": "BBC News Brasil",
-    "category": "Brasil e mundo",
-    "title": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha",
-    "summary": "Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens do mundo.",
-    "url": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T11:54:53+00:00"
-  },
-  {
-    "source": "Agência Brasil",
+    "source": "Nexo Jornal",
     "category": "Brasil",
-    "title": "Procon-RJ encontra irregularidades na venda de bacalhau",
-    "summary": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de fiscalização no Mercado Municipal (Cadeg), em",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
-    "date": "2026-12-18T11:48:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "COMMENTARY: Morning Bid: Is Nvidia off Santa's naughty list? - Reuters",
-    "summary": "COMMENTARY: Morning Bid: Is Nvidia off Santa's naughty list? Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjBhVDRXdU4zNFU4emJGbUw4WFR0bVBnVEhHOTQ5a0NFYnQtcHQ1Y2NCaG1vcXhZR2I3dUEzUkp6YldJNGx1RlA3MnloSXVOci12YUlwVGFQMjRjcGRJQ3hSOGJFYk5nVEpEcWJiSDcwSXo3aVdqcVZ3YUw5UTFRSzlmNXZ2WGNtTEZwNUNpODVfMmhoX3RZ?oc=5",
-    "date": "2026-12-18T11:41:50+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Facebook-owner Meta's legal challenge against UK media regulator fails - Reuters",
-    "summary": "Facebook-owner Meta's legal challenge against UK media regulator fails Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUtsX0djN09DRHV3UHNuX2ZJRXFhYkZOOFUxUjZySDRuQnl1eDBDY2cxWG04RC1pNnh6TFJ5bExlaHgzTmtucl9PSUtsbVBaREtqeVc2d0N4VVRrYWhQaTU3eDZwU2VtT21nSzR2WG9GdTRUV2pfNjhEcDVyWTNaSnZBUDFKX29YU3VRSHR1NVR2SHNmNS1NMTluRQ?oc=5",
-    "date": "2026-12-18T11:27:54+00:00"
+    "title": "‘Amizade’: às vezes é preciso conquistar a liberdade à força",
+    "summary": "O ‘Nexo’ publica um trecho de ‘Amizade’, de Nathan Harris. No livro, os irmãos June e Coleman, ex-escravizados do sul dos Estados Unidos, enfrentam uma longa jornada pelo deserto para se reencontrar Fui arrastando o baú da sra. Harper com uma mão, minha mala sobre ele, na outra c",
+    "url": "https://www.nexojornal.com.br/estante-trechos/2026/12/18/livro-amizade-nathan-harris-eua-trecho",
+    "date": "2026-12-18T20:00:36+00:00"
   },
   {
     "source": "BBC News Brasil",
     "category": "Brasil e mundo",
-    "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-    "summary": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
-    "url": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T11:25:23+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Bitcoin likely to remain subdued next year after a painful 2026 - Reuters",
-    "summary": "Bitcoin likely to remain subdued next year after a painful 2026 Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
-    "date": "2026-12-18T11:22:39+00:00"
-  },
-  {
-    "source": "Agência Brasil",
-    "category": "Brasil",
-    "title": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
-    "summary": "O desabamento de uma casa na madrugada desta sexta-feira (18), na zona leste de São Paulo, matou um homem – policial militar – de 45 anos e seus dois filhos, de 3 e 5 anos. Mais duas pessoas que também moravam na residência – uma mulher de 39 anos e um adolescente de 15 – sobrevi",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
-    "date": "2026-12-18T11:20:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
-    "summary": "Former German chancellor Schroeder leaves Russian company board after EU sanctions Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5",
-    "date": "2026-12-18T11:16:51+00:00"
+    "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+    "summary": "A dívida pública mexicana atingiu seu nível máximo em 35 anos, despertando alertas sobre o que poderá acontecer no futuro se o endividamento continuar crescendo no país.",
+    "url": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T19:56:16+00:00"
   },
   {
     "source": "BBC News Brasil",
     "category": "Brasil e mundo",
-    "title": "Exagerou na bebida nas festas? O que comer para combater a ressaca",
-    "summary": "A principal recomendação para evitar a ressaca é beber menos álcool. Mas, se houver exagero, uma alimentação adequada pode ajudar a reduzir os sintomas no dia seguinte",
-    "url": "https://www.bbc.com/portuguese/articles/cvrlg128jd6jo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18T11:09:06+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
-    "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
-    "date": "2026-12-18T11:00:00+00:00"
-  },
-  {
-    "source": "Agência Pública",
-    "category": "Investigativo",
-    "title": "Diálogos que marcaram o ano",
-    "summary": "Fechamento da temporada do Pauta Pública destaca conversas sobre um mundo em que a realidade esteve em disputa",
-    "url": "https://apublica.org/podcast/2026/12/podcast-pauta-publica/dialogos-que-marcaram-o-ano/",
-    "date": "2026-12-18T11:00:00+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
-    "summary": "Japan's biggest postwar military buildup reaches factories and homes Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
-    "date": "2026-12-18T10:55:58+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
-    "summary": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
-    "date": "2026-12-18T10:06:29+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "Iran's economy is under siege, but resisting collapse - Reuters",
-    "summary": "Iran's economy is under siege, but resisting collapse Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-    "date": "2026-12-18T09:40:26+00:00"
-  },
-  {
-    "source": "Reuters",
-    "category": "Brasil e mundo",
-    "title": "China unconditionally approves Mercedes-Benz's new China JV - Reuters",
-    "summary": "China unconditionally approves Mercedes-Benz's new China JV Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ?oc=5",
-    "date": "2026-12-18T09:23:14+00:00"
+    "title": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
+    "summary": "Deputada evitar criticar petista por não indicar mulheres ao Supremo e espera contar com seu apoio para disputar a Prefeitura de São Paulo em 2028.",
+    "url": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18T19:41:21+00:00"
   }
 ]
